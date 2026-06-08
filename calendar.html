@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matches | NJUIT Football Team</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="calendar-page">
+  <header class="site-header">
+    <div class="brand">NJUIT Football Team</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="staff.html" class="nav-link">Team Staff</a>
+      <a href="players.html" class="nav-link">Players</a>
+      <a href="training.html" class="nav-link">Training</a>
+      <a href="calendar.html" class="nav-link">Matches</a>
+      <a href="performance.html" class="nav-link">Performance</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">🌙</button>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="section page-header">
+      <div>
+        <span class="eyebrow">Matchday overview</span>
+        <h1>Calendar&Match results</h1>
+        <p>Browse past and upcoming university matches with lineup information.</p>
+      </div>
+      <div class="match-search">
+        <input id="matchSearch" type="search" placeholder="Search matches by opponent" aria-label="Search matches" />
+        <select id="semesterFilter" aria-label="Filter by semester">
+          <option value="all">All semesters</option>
+          <option value="Fall 2026">Spring 2026</option>
+          <option value="Spring 2026">Fall 2025</option>
+        </select>
+        <div id="calendarFilterIndicator" class="filter-indicator" aria-live="polite"></div>
+      </div>
+      </div>
+      <div>
+        <figure class="hero-figure2">
+          <img src="js/team1.jpg" alt="Team huddled together before a match" class="hero-image1" />
+          <img src="js/team2.jpg" alt="Team celebrating a goal" class="hero-image2" />
+          <img src="js/team3.jpg" alt="Celebrating under the rain" class="hero-image3" />
+          <img src="js/match1.jpg" alt="Team during a match" class="hero-image4" />
+          <img src="js/match2.jpg" alt="Team during a match" class="hero-image5" />
+          <img src="js/match3.jpg" alt="Team during a match" class="hero-image6" />
+        </figure>
+        <div><center><figcaption><strong>Team huddled together before a match and Celebrating victory!</strong></figcaption></center></div>
+      </div>
+    </section>
+
+    <section class="section calendar-grid" id="matchGrid">
+      <!-- Match cards inserted by JavaScript -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2026 Football thunder bolt⚽️🥅</div>
+    <div class="social-links">
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

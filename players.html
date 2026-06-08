@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Players | NJUIT Football Team</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="players-page">
+  <header class="site-header">
+    <div class="brand">NJUIT Football Team</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="staff.html" class="nav-link">Team Staff</a>
+      <a href="players.html" class="nav-link">Players</a>
+      <a href="training.html" class="nav-link">Training</a>
+      <a href="calendar.html" class="nav-link">Matches</a>
+      <a href="performance.html" class="nav-link">Performance</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">🌙</button>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="section page-header">
+      <div>
+        <span class="eyebrow">Meet the squad</span>
+        <h1>Players roster and profiles</h1>
+        <p>Explore player details, positions, and performance with advanced filtering and analytics.</p>
+      </div>
+      <div class="player-controls">
+        <div class="control-group">
+          <input id="playerSearch" type="search" placeholder="Search player by name..." aria-label="Search players" class="search-input" />
+          <select id="positionFilter" aria-label="Filter players by position" title="Filter players by position" class="filter-select">
+            <option value="all">All Positions</option>
+            <option value="Goalkeeper">Goalkeepers</option>
+            <option value="Defender">Defenders</option>
+            <option value="Defender Midfielder">Def. Midfielders</option>
+            <option value="Midfielder">Central Midfielders</option>
+            <option value="Attacking Midfielder">Att. Midfielders</option>
+            <option value="Winger">Wingers</option>
+            <option value="Forward">Forwards</option>
+          </select>
+          <select id="sortSelect" aria-label="Sort players" title="Sort players" class="filter-select">
+            <option value="name">Sort by Name</option>
+            <option value="jersey">Sort by Jersey</option>
+            <option value="goals">Sort by Goals</option>
+            <option value="assists">Sort by Assists</option>
+            <option value="rating">Sort by Rating</option>
+          </select>
+        </div>
+        <div class="stats-summary" id="statsSummary">
+          <div class="stat-badge"><span class="stat-label">Total Players:</span><span class="stat-value" id="totalPlayers">0</span></div>
+          <div class="stat-badge"><span class="stat-label">Total Goals:</span><span class="stat-value" id="totalGoals">0</span></div>
+          <div class="stat-badge"><span class="stat-label">Total Assists:</span><span class="stat-value" id="totalAssists">0</span></div>
+          <div class="stat-badge"><span class="stat-label">Avg Rating:</span><span class="stat-value" id="avgRating">0</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section class="section dashboard-section">
+      <div class="section-header">
+        <h2>Team Statistics</h2>
+      </div>
+      <div class="dashboard-grid" id="dashboardGrid">
+        <!-- Dashboard cards inserted by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories-section">
+      <div class="section-header">
+        <h2>Browse by Position</h2>
+      </div>
+      <div class="categories-container" id="categoriesContainer">
+        <!-- Collapsible categories inserted by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Players Grid Section -->
+    <section class="section players-section">
+      <div class="section-header">
+        <h2 id="playersHeading">All Players</h2>
+      </div>
+      <div class="player-grid" id="playerGrid">
+        <!-- Player cards are inserted here by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Add/Edit Player Form -->
+    <section class="section add-player-section">
+      <div class="section-header">
+        <h2>Add New Player</h2>
+      </div>
+      <form id="addPlayerForm" class="player-form">
+        <div class="form-row">
+          <input type="text" id="newPlayerName" placeholder="Player Name" required />
+          <input type="number" id="newPlayerJersey" placeholder="Jersey Number" min="1" max="99" required />
+          <select id="newPlayerPosition" aria-label="Select player position" title="Select player position" required>
+            <option value="">Select Position</option>
+            <option value="Goalkeeper">Goalkeeper</option>
+            <option value="Defender">Defender</option>
+            <option value="Defender Midfielder">Defender Midfielder</option>
+            <option value="Midfielder">Central Midfielder</option>
+            <option value="Attacking Midfielder">Attacking Midfielder</option>
+            <option value="Winger">Winger</option>
+            <option value="Forward">Forward</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <input type="text" id="newPlayerHeight" placeholder="Height (e.g., 1.80m)" required />
+          <input type="text" id="newPlayerWeight" placeholder="Weight (e.g., 75kg)" required />
+          <input type="number" id="newPlayerGoals" placeholder="Goals" min="0" />
+          <input type="number" id="newPlayerAssists" placeholder="Assists" min="0" />
+        </div>
+        <button type="submit" class="btn btn-primary">Add Player</button>
+        <div id="formNotice" class="notification"></div>
+      </form>
+    </section>
+
+    <!-- Player Detail Modal -->
+    <div id="playerModal" class="player-modal">
+      <div class="modal-content">
+        <button class="modal-close" id="modalCloseBtn">&times;</button>
+        <div class="modal-header">
+          <div class="modal-avatar" id="modalAvatar"></div>
+          <div class="modal-header-text">
+            <h2 id="modalPlayerName"></h2>
+            <p id="modalPlayerPosition"></p>
+            <div class="modal-rating" id="modalRating"></div>
+          </div>
+        </div>
+        <div class="modal-body">
+          <ul class="modal-stats" id="modalStats"></ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2026 Football thunder bolt⚽️🥅</div>
+    <div class="social-links">
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

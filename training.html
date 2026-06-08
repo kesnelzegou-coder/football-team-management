@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Training | NJUIT Football Team</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="training-page">
+  <header class="site-header">
+    <div class="brand">NJUIT Football Team</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="staff.html" class="nav-link">Team Staff</a>
+      <a href="players.html" class="nav-link">Players</a>
+      <a href="training.html" class="nav-link">Training</a>
+      <a href="calendar.html" class="nav-link">Matches</a>
+      <a href="performance.html" class="nav-link">Performance</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">🌙</button>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="section page-header">
+      <div>
+        <span class="eyebrow">Preparation hub</span>
+        <h1>Training management</h1>
+        <p>Schedule sessions, track attendance, and manage player fatigue with one interface.</p>
+      </div>
+    </section>
+
+    <section class="section training-panel">
+      <div class="training-summary">
+        <h2>Weekly schedule</h2>
+        <p>Review session details for drills, rest, and recovery.</p>
+        <figure class="hero-figure3">
+         <img src="js/training1.jpg" alt="Team training session" class="hero-image1"/>
+        </figure>
+      </div>
+      <div class="training-widgets">
+        <div class="indicator-card">
+          <h3 id="weeklySessionCount">3 sessions</h3>
+          <p>Scheduled this week</p>
+        </div>
+        <div class="indicator-card">
+          <h3>63%</h3>
+          <p>Attendance rate</p>
+        </div>
+        <div class="indicator-card">
+          <h3>Low</h3>
+          <p>Average fatigue</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section schedule-section">
+      <div class="section-header">
+        <span class="eyebrow">Interactive table</span>
+        <h2>Training sessions</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Focus</th>
+              <th>Attendance</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section add-session">
+
+      <div class="section-header">
+        <span class="eyebrow">Manage sessions</span>
+        <h2>Add a new training session</h2>
+      </div>
+      <form id="sessionForm" class="session-form">
+        <input type="text" id="sessionDate" placeholder="Date (e.g. dd/mm/yyyy)" required />
+        <input type="text" id="sessionTime" placeholder="Time (e.g. 4:00 PM)" required />
+        <input type="text" id="sessionFocus" placeholder="Focus (e.g. Strength)" required />
+        <select id="sessionAttendance" aria-label="Attendance level" title="Attendance level" required>
+          <option value="High">High Attendance</option>
+          <option value="Medium">Medium Attendance</option>
+          <option value="Low">Low Attendance</option>
+        </select>
+        <select id="sessionStatus" aria-label="Session status" title="Session status" required>
+          <option value="Planned">Planned</option>
+          <option value="Completed">Completed</option>
+          <option value="Recovery">Recovery</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Add Session</button>
+      </form>
+      <div id="trainingNotice" class="notification"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2026 Football thunder bolt⚽️🥅</div>
+    <div class="social-links">
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

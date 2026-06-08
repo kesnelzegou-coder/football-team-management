@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Performance | NJUIT Football Team</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="performance-page">
+  <header class="site-header">
+    <div class="brand">NJUIT Football Team</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="staff.html" class="nav-link">Team Staff</a>
+      <a href="players.html" class="nav-link">Players</a>
+      <a href="training.html" class="nav-link">Training</a>
+      <a href="calendar.html" class="nav-link">Matches</a>
+      <a href="performance.html" class="nav-link">Performance</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">🌙</button>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="section page-header">
+      <div>
+        <span class="eyebrow">Match analytics</span>
+        <h1>Individual player performance</h1>
+        <p>Track goals, assists, playing time, and discipline throughout the season.</p>
+      </div>
+    </section>
+
+    <section class="section metrics-grid" id="performanceCharts">
+      <!-- Performance chart cards populated by JavaScript -->
+    </section>
+
+    <section class="section ranking-grid">
+      <article class="ranking-card">
+        <h3>Top Scorers</h3>
+        <ol id="topScorers"></ol>
+      </article>
+      <article class="ranking-card">
+        <h3>Best Assist Providers</h3>
+        <ol id="bestAssists"></ol>
+      </article>
+      <article class="ranking-card">
+        <h3>Most Valuable Players</h3>
+        <ol id="mvpPlayers"></ol>
+      </article>
+      <article class="ranking-card">
+        <h3>Top Defenders</h3>
+        <ol id="topDefenders"></ol>
+      </article>
+      <article class="ranking-card">
+        <h3>Top Midfielders</h3>
+        <ol id="topMidfielders"></ol>
+      </article>
+    </section>
+
+    <section class="section performance-history">
+      <div class="section-header">
+        <span class="eyebrow">History</span>
+        <h2>Recent performance timeline</h2>
+      </div>
+      <div class="timeline-cards" id="performanceHistory">
+        <!-- History cards loaded by JavaScript -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2026 Football thunder bolt⚽️🥅</div>
+    <div class="social-links">
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
