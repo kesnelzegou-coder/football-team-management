@@ -30,7 +30,6 @@ const staff = [
   { role: 'Head Coach', name: ' Albert Asimo ', major: 'Software Engineering', style: 'High pressing, possession', favoriteTeam: 'Liverpool FC', favoriteCoach: 'Jürgen Klopp', formation: '4-3-3', image: 'images/albert.jpg' },
   { role: 'Assistant Coach', name: 'Azed', major: 'Software Engineering', style: 'Box to box defensive', favoriteTeam: 'Liverpool FC', favoriteCoach: 'Jürgen Klopp', formation: '4-3-3', image: 'images/azed.jpg' },
 ];
-
 const captain = [
   { role: 'Team Captain', name: 'Fuego', position: 'Defender Midfielder', experience: ' 2 years as captain', favoriteTeam: ' Arsenal FC', philosophy: ' Lead by example, inspire through action.',image: 'images/Fuego.jpg' },
   { role: 'Vice Team Captain', name: 'Brahim', position: 'Midfielder', experience: ' 1 year as captain', favoriteTeam: ' FC Barcelona', philosophy: ' Unity, hard work, and passion drive our success.', image: 'images/brahim2.jpg' },
