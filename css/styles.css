@@ -323,16 +323,14 @@ body.light-mode .btn-secondary {
   column-gap: 2.5rem;
   justify-items: stretch;
   padding: 1.5rem;
-  width: 200%;
+  width: 100%;
   height:100%;
-  background: linear-gradient(180deg, rgba(225, 102, 102, 0.04), hsla(0, 0%, 100%, 0.04));
-  box-shadow: var(--shadow);
 }
 
 .hero-figure1 img {
-  width: 600px;
+  width: 400px;
   display: flex;
-  aspect-ratio: 14 / 10;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
    border-radius: 2rem;
   overflow: hidden;
@@ -340,8 +338,8 @@ body.light-mode .btn-secondary {
 }
 
 .hero-figure2 img{
-  width: 600PX;
-  aspect-ratio: 14 / 10;
+  width: 400PX;
+  aspect-ratio: 16 / 10;
   border-radius: 1.5rem;
   object-fit: cover;
    border-radius: 2rem;
@@ -349,10 +347,10 @@ body.light-mode .btn-secondary {
   border: 1px solid yellowgreen;
 }
  .hero-figure3,.hero-figure4 img{
-  width:600px;
+  width:400px;
    object-fit: cover;
   display: flex;
-  aspect-ratio: 14 / 10;
+  aspect-ratio: 16 / 10;
    border-radius: 2rem;
   overflow: hidden;
   border: 1px solid yellowgreen;
