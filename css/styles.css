@@ -328,7 +328,7 @@ body.light-mode .btn-secondary {
 }
 
 .hero-figure1 img {
-  width: 400px;
+  width: 500px;
   display: flex;
   aspect-ratio: 16 / 10;
   object-fit: cover;
