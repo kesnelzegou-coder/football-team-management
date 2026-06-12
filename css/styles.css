@@ -338,7 +338,7 @@ body.light-mode .btn-secondary {
 }
 
 .hero-figure2 img{
-  width: 400PX;
+  width: 600PX;
   aspect-ratio: 16 / 10;
   border-radius: 1.5rem;
   object-fit: cover;
@@ -347,7 +347,7 @@ body.light-mode .btn-secondary {
   border: 1px solid yellowgreen;
 }
  .hero-figure3,.hero-figure4 img{
-  width:400px;
+  width:600px;
    object-fit: cover;
   display: flex;
   aspect-ratio: 16 / 10;
